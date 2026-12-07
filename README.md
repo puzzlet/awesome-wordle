@@ -92,3 +92,10 @@ zh#allanchain | 4*2 | 8 | 22/36 |
 - Math:
   - Primel: https://converged.yt/primel/
   - Oodle: https://mathszone.co.uk/resources/grid/ooodle/
+- Krillion Today Unlimited (daily & unlimited rare-answer trivia):
+  - English: https://krilliontoday.com/unlimited
+  - German: https://krilliontoday.com/de/unlimited
+  - French: https://krilliontoday.com/fr/unlimited
+  - Spanish: https://krilliontoday.com/es/unlimited
+  - Portuguese (BR): https://krilliontoday.com/pt/unlimited
+  - Japanese: https://krilliontoday.com/ja/unlimited
