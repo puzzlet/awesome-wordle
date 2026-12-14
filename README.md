@@ -89,6 +89,7 @@ zh#allanchain | 4*2 | 8 | 22/36 |
 
 - Absurdle: https://qntm.org/files/wordle/
 - Letterle: https://edjefferson.com/letterle/
+- Cowordle (shared-board 5-letter duel vs Smart Bot or 2P): https://dailiesplay.com/cowordle/
 - Math:
   - Primel: https://converged.yt/primel/
   - Oodle: https://mathszone.co.uk/resources/grid/ooodle/
