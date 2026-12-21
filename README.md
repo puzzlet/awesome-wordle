@@ -88,6 +88,7 @@ zh#allanchain | 4*2 | 8 | 22/36 |
 ## Others
 
 - Absurdle: https://qntm.org/files/wordle/
+- Bollywood Daily (guess the Bollywood movie in 6 tries from emoji clues): https://klakhotia96.github.io/bollywood-daily/
 - Letterle: https://edjefferson.com/letterle/
 - Math:
   - Primel: https://converged.yt/primel/
